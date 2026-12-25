@@ -169,6 +169,14 @@
         </select>
       </div>
       <div>
+        <label>Preferred language for texts and emails <span class="es">/ Idioma preferido para mensajes y correos</span><span class="req">*</span></label>
+        <select name="preferred_language" required>
+          <option value="">Select… / Seleccione…</option>
+          <option value="english">English</option>
+          <option value="spanish">Español</option>
+        </select>
+      </div>
+      <div>
         <label>Gender <span class="es">/ Género</span></label>
         <select name="gender">
           <option value="">Prefer not to say / Prefiero no decir</option>
@@ -738,7 +746,7 @@
       dob: val('dob'), ssn: val('ssn'),
       address: val('address'), city: val('city'), state: val('state'), zip: val('zip'),
       phone: val('phone'), email: val('email'),
-      languages: val('languages'), drivers_license: val('drivers_license'),
+      languages: val('languages'), preferred_language: val('preferred_language'), drivers_license: val('drivers_license'),
       position: val('position'), start_date: val('start_date'),
       work_area: getChecked('work_area'), work_area_other: val('work_area_other'),
       availability: buildAvailability(),
